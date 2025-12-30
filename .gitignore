@@ -1,0 +1,34 @@
+# Build folders
+cmake-build-debug/
+cmake-build-release/
+build/
+CUnit_test/
+gnlTester/
+
+# CMake generated files
+CMakeCache.txt
+CMakeLists.txt
+CMakeFiles/
+cmake_install.cmake
+checker_Mac
+push_swap
+push_swap_test.sh
+traces.txt
+Push-Swap-Tester/
+#Makefile
+build.ninja
+
+# Compiled binaries and libraries
+*.a
+*.so
+
+# IDE files
+.idea/
+*.iml
+
+# OS and editor files
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
